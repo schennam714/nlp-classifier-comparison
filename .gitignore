@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Generated artifacts
+results/models/
+results/predictions/
+results/figures/
+results/matplotlib-cache/
+
+# Secrets
+.env
+.env.*

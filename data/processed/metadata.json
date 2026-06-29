@@ -1,0 +1,35 @@
+{
+  "dataset": "ag_news",
+  "labels": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "per_class": {
+    "test": {
+      "Business": 500,
+      "Sci/Tech": 500,
+      "Sports": 500,
+      "World": 500
+    },
+    "train": {
+      "Business": 5000,
+      "Sci/Tech": 5000,
+      "Sports": 5000,
+      "World": 5000
+    },
+    "val": {
+      "Business": 500,
+      "Sci/Tech": 500,
+      "Sports": 500,
+      "World": 500
+    }
+  },
+  "seed": 371,
+  "sizes": {
+    "test": 2000,
+    "train": 20000,
+    "val": 2000
+  }
+}
